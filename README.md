@@ -141,3 +141,11 @@ dotnet publish VioletToolBox/SmartTool.csproj -c Release -r win-x64 --self-conta
 ## 许可证
 
 本项目采用 GNU General Public License v3.0（GPL-3.0）或更高版本授权，详见 [LICENSE](LICENSE)。
+
+
+## Important Notes
+This is a research prototype.
+Outputs may contain hallucinations or factual errors.
+Do not treat results as authoritative advice.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
