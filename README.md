@@ -191,3 +191,16 @@ public class DevDataSeeder implements DataSeeder {
 ```bash
 java -jar VioletToolBox.jar --spring.profiles.active=staging
 ```
+
+
+## Prerequisites
+
+Before installing VioletToolBox, make sure you have the following:
+
+| Tool | Version | Notes |
+|------|---------|-------|
+| Java | 21+ | LTS recommended |
+| Maven | 3.9+ | Or Gradle 8.x |
+| Git | 2.40+ | For cloning submodules |
+
+Check versions: `java -version`, `mvn -v`, `git --version`
